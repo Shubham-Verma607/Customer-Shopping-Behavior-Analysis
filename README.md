@@ -114,7 +114,7 @@ The analysis can help businesses explore the following strategies:
 Aspiring Data Analyst | Python | MySQL | Power BI
 
 - GitHub: [GitHub Profile](https://github.com/Shubham-Verma607)
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/shubhamverma234)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/shubhamverma234)
 
 ---
 
